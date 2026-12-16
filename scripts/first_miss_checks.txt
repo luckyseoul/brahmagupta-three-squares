@@ -1,0 +1,4 @@
+Complete list through x=1465 [(40, 24), (145, 24), (180, 144), (260, 64), (544, 480), (793, 168), (1300, 1200), (1465, 936)]
+T 36 prime 151 order 10 excluded X 30 subgroup X values [1, 0, 90, 9, 149]
+T 13 prime 61 order 24 excluded X 21 subgroup X values [0, 1, 2, 56, 39, 23, 60, 15, 27, 59, 48, 10]
+PASS

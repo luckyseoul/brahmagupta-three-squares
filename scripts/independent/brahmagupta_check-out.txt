@@ -1,0 +1,9 @@
+solutions x<=1500: [(40, 24), (145, 24), (180, 144), (260, 64), (544, 480), (793, 168), (1300, 1200), (1465, 936)]
+x<=1000 count: 6
+Pell unit for D=27265: 71159335082224218877493249 430952228008809659454720 1
+seeds at 13/6: [3, 8220, 469977, 1280452164, 616678254796367, 1680139678847193404, 96061679470069153021, 261720010457736748814308]
+  -> (793, 168)
+  -> (5887885081, 1254224040)
+integer slopes 2..60: seeds exist exactly for a=2m^2
+rational test: slopes passing table rule (1..100): 629 mismatches vs full Hilbert symbols: 0
+slope 5 point: (Fraction(1405, 8), Fraction(53, 8))

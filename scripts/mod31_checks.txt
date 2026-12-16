@@ -1,0 +1,10 @@
+r/2 is 2 mod 11 and is a nonsquare.
+r-1 is 27 mod 31 and is a nonsquare.
+t = 3 mod 31, P = (0, 6) order 18, first nine X = [0, 16, 12, 8, 17, 23, 5, 2, 14]
+t = 28 mod 31, P = (0, 25) order 18, first nine X = [0, 16, 12, 8, 17, 23, 5, 2, 14]
+Neither subgroup contains a point with X = 13.
+Slope 13/6 has matrix (89, 22, 319, 144) mod 341, order 15.
+Checked primitive pairs through the first full modular period.
+Slope 61/28 has matrix (71, 260, 81, 239) mod 341, order 44.
+Checked primitive pairs through the first full modular period.
+PASS

@@ -1,0 +1,3 @@
+Passed independent 2-adic check on 629 admissible slopes through 100.
+36 small slopes generated 841 positive and 2891 negative-y pairs.
+PASS

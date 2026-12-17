@@ -2,6 +2,8 @@
 
 Research note, 16 December 2026 · [PDF](brahmagupta-three-squares.pdf) · [LaTeX source](brahmagupta-three-squares.tex)
 
+DOI: [10.5281/zenodo.25310052](https://doi.org/10.5281/zenodo.25310052)
+
 **Draft. The arguments have not been peer reviewed.**
 
 ## Credit
@@ -69,3 +71,7 @@ python3 verify_mod31.py && python3 verify_sections.py && python3 first_miss.py
 python3 independent/brahmagupta_check.py
 python3 independent/brahmagupta_ec_check.py
 ```
+
+## Cite
+
+Nicholas Perry, *All solutions of Brahmagupta's three-square problem*, research note, Zenodo, 2026. doi:[10.5281/zenodo.25310052](https://doi.org/10.5281/zenodo.25310052)
